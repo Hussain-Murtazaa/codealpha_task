@@ -1,0 +1,5 @@
+requests
+streamlit
+deep-translator
+pyttsx3
+pyperclip
